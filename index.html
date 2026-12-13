@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>花间集 · AI 人像相册</title>
+<meta name="description" content="粉色格纹、紫鸢尾、列车上的花。三组 AI 人像，36 张单图，6 张拼图。">
+<meta property="og:title" content="花间集 · AI 人像相册">
+<meta property="og:description" content="三组写真，36 张 AI 人像。">
+<meta property="og:image" content="https://66950.github.io/portrait-albums/assets/cover.jpg">
+<meta property="og:url" content="https://66950.github.io/portrait-albums/">
+<meta name="theme-color" content="#faf8f5">
+<link rel="icon" href="assets/flower.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="gallery.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 14l4-4M8.5 10l-3 3a4.25 4.25 0 0 0 6 6l3-3m1-2 3-3a4.25 4.25 0 0 0-6-6l-3 3"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 19h2"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M11 3v18M11 12h10"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<div class="brand"><img src="assets/flower.svg" alt=""><strong>花间集</strong><span>AI 人像相册</span></div>
+<div class="tools">
+<button id="copy"><svg><use href="#link"/></svg>复制链接</button>
+<a class="archive" href="https://github.com/66950/portrait-albums/releases/download/v1.0/portraits.zip"><svg><use href="#down"/></svg>下载全部</a>
+</div></div></header>
+<main class="wrap">
+<aside>
+<div class="intro"><div class="series"><span id="volume"></span><i></i>03</div>
+<h1 id="title"></h1><p id="subtitle"></p></div>
+<nav aria-label="选择相册"></nav>
+<div class="formats"><span>查看拼图</span>
+<button data-mode="album"><svg><use href="#phone"/></svg>相册版</button>
+<button data-mode="collage"><svg><use href="#grid"/></svg>纯拼图</button>
+</div>
+</aside>
+<div>
+<section id="photos" aria-label="人像照片"></section>
+<div class="end"><span>12 张单图 · 2 张拼图</span><button id="nextAlbum"></button></div>
+</div>
+</main>
+<noscript>请开启 JavaScript 查看相册，或使用上方的下载按钮。</noscript>
+<dialog id="light" aria-label="照片查看器">
+<div class="viewer">
+<div class="vbar"><span id="caption"></span><button id="close" aria-label="关闭预览"><svg><use href="#x"/></svg></button></div>
+<div class="stage"><img id="focus" alt=""></div>
+<div class="vfoot"><button id="prev" aria-label="上一张"><svg><use href="#arrow"/></svg></button>
+<a id="save" download><svg><use href="#down"/></svg>下载原图</a>
+<button id="next" aria-label="下一张"><svg><use href="#arrow"/></svg></button></div>
+</div>
+</dialog>
+<div role="status" id="toast"></div>
+</body></html>
